@@ -22,3 +22,14 @@ public class CalculationServiceImpl implements CalculationService {
 		System.out.println("CalculationServiceImpl.calc: " + operation + " " + x + ", " + y);
 		double result = 0.0;
 		switch (operation) {
+		case "+":
+			result = x + y;
+			break;
+		case "-":
+			result = x - y;
+			break;
+		}
+		return prefix + result;
+	}
+
+}
