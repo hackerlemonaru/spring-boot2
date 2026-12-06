@@ -15,3 +15,5 @@ public class DataServiceImpl implements DataService {
 		int result = this.random.nextInt(100);
 		return result;
 	}
+
+}
