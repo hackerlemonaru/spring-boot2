@@ -28,3 +28,8 @@ public class MyConfig {
 
 //	@Bean("MyService")
 //	@Lazy
+//	public ExpensiveService expensiveService() {
+//		return new ExpensiveService();
+//	}
+
+}
