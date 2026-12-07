@@ -22,3 +22,8 @@ public class Application {
         System.out.println("Main - requesting MessageService");
         //MessageService service = (MessageService)ctx.getBean("MessageService");
         MessageService service = ctx.getBean(MessageService.class);
+        System.out.println(service.getMessage());
+
+        System.out.println("Main - requesting MessageService (again)");
+        MessageService s2 = ctx.getBean(MessageService.class);
+        if (service == s2) {
