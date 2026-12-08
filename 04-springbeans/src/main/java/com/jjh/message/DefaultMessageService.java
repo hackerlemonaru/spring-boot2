@@ -17,3 +17,8 @@ public class DefaultMessageService implements MessageService {
 	}
 
 	public String getMessage() {
+		System.out.println("DefaultMessageService.getMessage()");
+		return message;
+	}
+
+}
