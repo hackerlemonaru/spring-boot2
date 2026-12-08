@@ -48,3 +48,7 @@ public class Application {
 
         DataService data = ctx.getBean("MyDataService", DataService.class);
         System.out.println(data.getData());
+
+    }
+
+}
