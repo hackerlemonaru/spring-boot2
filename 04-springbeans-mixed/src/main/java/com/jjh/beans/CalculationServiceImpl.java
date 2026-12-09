@@ -10,3 +10,8 @@ public class CalculationServiceImpl implements CalculationService {
 	private String prefix = ">";
 
 	public CalculationServiceImpl() {
+		System.out.println("CalculationServiceImpl.<cons>");
+	}
+
+	public void setPrefix(String prefix) {
+		System.out.println("CalculationServiceImpl.setPrefix");
