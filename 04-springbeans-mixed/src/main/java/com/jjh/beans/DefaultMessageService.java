@@ -18,3 +18,4 @@ public class DefaultMessageService implements MessageService {
 		return message + ": " + name;
 	}
 
+}
