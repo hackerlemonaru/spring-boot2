@@ -12,3 +12,9 @@ public class DefaultMessageService implements MessageService {
 		System.out.println("DefaultMessageService.<cons>(" + msg + ")");
 		message = msg;
 	}
+
+	public String getMessage(String name) {
+		System.out.println("DefaultMessageService.getMessage(" + name + ")");
+		return message + ": " + name;
+	}
+
