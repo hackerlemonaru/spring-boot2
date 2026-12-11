@@ -19,3 +19,12 @@ public class Application {
 		System.out.println("Main - obtaining Application Context");
 		ApplicationContext ctx = SpringApplication.run(Application.class, args);
 		
+		System.out.println("Main - requesting CalculcationService");
+		CalculationService calc = ctx.getBean("CalculationService", CalculationService.class);
+		System.out.println("Main - "+ calc.calc("+", 10, 12));
+
+		System.out.println("Main - requesting MessageService");
+		MessageService messageService = ctx.getBean("MessageService", MessageService.class);
+		System.out.println("Main - "+ messageService.getMessage("John"));
+		
+		System.out.println("Done");
