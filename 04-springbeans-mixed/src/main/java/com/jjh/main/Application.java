@@ -28,3 +28,7 @@ public class Application {
 		System.out.println("Main - "+ messageService.getMessage("John"));
 		
 		System.out.println("Done");
+		
+	}
+
+}
