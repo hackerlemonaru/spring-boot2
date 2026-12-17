@@ -10,3 +10,8 @@ import com.jjh.logging.LoggingService;
 
 @Configuration
 public class MyConfig {
+
+	public MyConfig() {
+		System.out.println("MyConfig.<init>()");
+	}
+	
