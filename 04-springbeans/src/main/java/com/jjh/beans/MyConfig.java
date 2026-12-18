@@ -15,3 +15,8 @@ public class MyConfig {
 		System.out.println("MyConfig.<init>()");
 	}
 	
+	@Bean
+	public LoggingService loggingService() {
+		return new LoggingService();
+	}
+	
