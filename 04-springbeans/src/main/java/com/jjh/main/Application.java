@@ -40,3 +40,8 @@ public class Application {
         System.out.println("Main - requesting ExpensiveService");
         ExpensiveService es = ctx.getBean(ExpensiveService.class);
 
+        PrintService printer = ctx.getBean(PrintService.class);
+        printer.print("Hello");
+
+        LoggingService logging = ctx.getBean(LoggingService.class);
+        logging.log("logged message");
