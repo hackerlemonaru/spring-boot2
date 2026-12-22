@@ -27,3 +27,8 @@ public class Application {
 		MessageService messageService = ctx.getBean("MessageService", MessageService.class);
 		System.out.println("Main - "+ messageService.getMessage("John"));
 		
+		System.out.println("Done");
+		
+	}
+
+}
