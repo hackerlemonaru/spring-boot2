@@ -12,3 +12,11 @@ public class CalculationServiceImpl implements CalculationService {
 	public CalculationServiceImpl() {
 		System.out.println("CalculationServiceImpl.<cons>");
 	}
+
+	public void setPrefix(String prefix) {
+		System.out.println("CalculationServiceImpl.setPrefix");
+		this.prefix = prefix;
+	}
+
+	public String calc(String operation, double x, double y) {
+		System.out.println("CalculationServiceImpl.calc: " + operation + " " + x + ", " + y);
