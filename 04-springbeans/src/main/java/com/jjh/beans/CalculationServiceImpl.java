@@ -20,3 +20,10 @@ public class CalculationServiceImpl implements CalculationService {
 
 	public String calc(String operation, double x, double y) {
 		System.out.println("CalculationServiceImpl.calc: " + operation + " " + x + ", " + y);
+		double result = 0.0;
+		switch (operation) {
+		case "+":
+			result = x + y;
+			break;
+		case "-":
+			result = x - y;
