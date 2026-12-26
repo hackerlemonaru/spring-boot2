@@ -6,3 +6,8 @@ public class DataServiceImpl implements DataService {
 	
 	private Random random;
 	
+	public DataServiceImpl() {
+		random = new Random();
+	}
+
+	@Override
