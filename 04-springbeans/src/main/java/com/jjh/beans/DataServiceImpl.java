@@ -11,3 +11,9 @@ public class DataServiceImpl implements DataService {
 	}
 
 	@Override
+	public int getData() {
+		int result = this.random.nextInt(100);
+		return result;
+	}
+
+}
