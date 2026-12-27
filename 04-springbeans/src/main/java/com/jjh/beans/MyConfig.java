@@ -23,3 +23,13 @@ public class MyConfig {
 	@Bean(name = "MyDataService")
 	@Scope(ConfigurableBeanFactory.SCOPE_PROTOTYPE)
 	public DataService dataService() {
+		return new DataServiceImpl();
+	}
+
+//	@Bean("MyService")
+//	@Lazy
+//	public ExpensiveService expensiveService() {
+//		return new ExpensiveService();
+//	}
+
+}
