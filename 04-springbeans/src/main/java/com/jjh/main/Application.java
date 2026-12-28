@@ -17,3 +17,14 @@ import com.jjh.logging.LoggingService;
 public class Application {
     public static void main(String[] args) {
         System.out.println("Main - Obtaining Application Context");
+        ApplicationContext ctx = SpringApplication.run(Application.class, args);
+
+        System.out.println("Main - requesting MessageService");
+        //MessageService service = (MessageService)ctx.getBean("MessageService");
+        MessageService service = ctx.getBean(MessageService.class);
+        System.out.println(service.getMessage());
+
+        System.out.println("Main - requesting MessageService (again)");
+        MessageService s2 = ctx.getBean(MessageService.class);
+        if (service == s2) {
+            System.out.println("Main -> They are the same service instance");
