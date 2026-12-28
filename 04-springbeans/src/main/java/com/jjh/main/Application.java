@@ -28,3 +28,8 @@ public class Application {
         MessageService s2 = ctx.getBean(MessageService.class);
         if (service == s2) {
             System.out.println("Main -> They are the same service instance");
+        }
+        System.out.println("Main - requesting CalculationService");
+        CalculationService calc = ctx.getBean(CalculationService.class);
+        System.out.println("Main - " + calc.calc("+", 10, 12));
+
