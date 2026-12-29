@@ -6,3 +6,9 @@ import org.springframework.stereotype.Component;
 public class DefaultMessageService implements MessageService {
 	
 	private String message;
+	
+	public DefaultMessageService() {
+		this("Welcome");
+	}
+	
+	public DefaultMessageService(String msg) {
