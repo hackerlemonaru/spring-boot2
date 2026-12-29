@@ -45,3 +45,10 @@ public class Application {
 
         LoggingService logging = ctx.getBean(LoggingService.class);
         logging.log("logged message");
+
+        DataService data = ctx.getBean("MyDataService", DataService.class);
+        System.out.println(data.getData());
+
+    }
+
+}
