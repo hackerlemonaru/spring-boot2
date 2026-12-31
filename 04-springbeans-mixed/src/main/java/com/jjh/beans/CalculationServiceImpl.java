@@ -24,3 +24,8 @@ public class CalculationServiceImpl implements CalculationService {
 		switch (operation) {
 		case "+":
 			result = x + y;
+			break;
+		case "-":
+			result = x - y;
+			break;
+		}
