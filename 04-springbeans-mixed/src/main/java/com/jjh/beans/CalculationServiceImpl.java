@@ -29,3 +29,7 @@ public class CalculationServiceImpl implements CalculationService {
 			result = x - y;
 			break;
 		}
+		return prefix + result;
+	}
+
+}
