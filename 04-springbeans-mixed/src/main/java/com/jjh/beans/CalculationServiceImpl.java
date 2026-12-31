@@ -8,3 +8,9 @@ import org.springframework.stereotype.Component;
 @Scope(ConfigurableBeanFactory.SCOPE_PROTOTYPE)
 public class CalculationServiceImpl implements CalculationService {
 	private String prefix = ">";
+
+	public CalculationServiceImpl() {
+		System.out.println("CalculationServiceImpl.<cons>");
+	}
+
+	public void setPrefix(String prefix) {
