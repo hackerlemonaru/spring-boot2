@@ -10,3 +10,11 @@
 		<relativePath /> <!-- lookup parent from repository -->
 	</parent>
 
+	<groupId>com.jjh</groupId>
+	<artifactId>04-springbeans-xml</artifactId>
+	<version>0.0.1-SNAPSHOT</version>
+	<packaging>jar</packaging>
+
+	<name>springbeans</name>
+	<url>http://maven.apache.org</url>
+
